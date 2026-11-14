@@ -119,14 +119,14 @@ import {
   const experiences = [
     {
       // title: "CRM Operations Associate | Technical support | Operations Support & CRM",
-      title: "Customer Support Representative",
+      title: "Fullstack Developer",
       company_name: "Michael Page(Client: Epic! Creations, Inc.)",
       icon: Michael_page,
       iconBg: "#383E56",
       date: "Dec 2024 - May 2026",
       //for fullstack developer role
       points: [
-        " Developed and scaled end-to-end features for high-traffic student and educator ecosystems, including multi-tier content discovery pipelines, digital book readers, and assignments management interfaces.",
+        "Developed and scaled end-to-end features for high-traffic student and educator ecosystems, including multi-tier content discovery pipelines, digital book readers, and assignments management interfaces.",
         "Well-versed with Agile Methodology.",
         "Participated in production calls, incident handling, and product requirement discussions.",
         "Developed web application features for the Epic School Plus digital literacy platform, creating frontend interfaces with React.js and writing backend logic using Django and Python.",
@@ -178,7 +178,7 @@ import {
       // ]
     },
     {
-      title: "Lead Generation Specialist",
+      title: "Software Engineer",
       company_name: "WhiteHat Jr(Client: Epic! Creations, Inc.)",
       icon: whitehatjr,
       iconBg: "#383E56",

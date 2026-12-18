@@ -1,5 +1,6 @@
 import { BrowserRouter } from 'react-router-dom';
 import { About, Contact, Experience, Hero, Navbar, Tech, Works, StarsCanvas } from './components';
+import PortfolioAIButton from './components/portfolioAssistant/PortfolioAIButton';
 
 const App = () => {
   const basename = '/my_portfolio/'
@@ -24,6 +25,7 @@ const App = () => {
           <Contact/>
           <StarsCanvas/>
         </div>
+        <PortfolioAIButton />
       </div>
     </BrowserRouter>
   )

@@ -11,13 +11,15 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
-    
+    "preview": "vite preview",
+    "dev:api": "node --env-file=.env server/index.js",
+    "test:api": "node --test server/index.test.js"
   },
   "dependencies": {
     "@emailjs/browser": "^4.3.3",
     "@react-three/drei": "^9.102.3",
     "framer-motion": "^11.0.14",
+    "prop-types": "^15.8.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.22.3",
@@ -39,5 +41,8 @@
     "postcss": "^8.4.35",
     "tailwindcss": "^3.4.1",
     "vite": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=20.6"
   }
 }

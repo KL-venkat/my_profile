@@ -38,7 +38,7 @@ const PortfolioAIButton = () => {
               <path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.86L3.5 20.5l4.3-1.15A8.5 8.5 0 1 0 12 3.5Z" />
               <path d="M8.5 12h.01M12 12h.01m3.5 0h.01" />
             </svg>
-            <span className="portfolio-ai-launcher-label">Ask Venkat AI</span>
+            <span className="portfolio-ai-launcher-label">Ask Venkat's AI</span>
           </>
         )}
       </motion.button>
